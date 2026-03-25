@@ -1,8 +1,9 @@
 from flask import Flask, render_template, request
 from datetime import datetime
 import requests
+import os
 
-BACKEND_URL = "http://0.0.0.0:9000"
+BACKEND_URL = os.getenv("BACKEND_URL", "http://backend:9000")
 
 app = Flask(__name__)
 
